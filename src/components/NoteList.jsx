@@ -1,4 +1,4 @@
-import { useNotes, useNotesDispatch } from "../contexts/notesContext";
+import { useNotes, useNotesDispatch } from "../contexts/NotesContext";
 
 function NoteList({ sortBy }) {
   const notes = useNotes();

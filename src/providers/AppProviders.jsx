@@ -1,4 +1,4 @@
-import { NotesProvider } from "../contexts/notesContext";
+import { NotesProvider } from "../contexts/NotesContext";
 
 function AppProviders({ children }) {
   return <NotesProvider>{children}</NotesProvider>;
